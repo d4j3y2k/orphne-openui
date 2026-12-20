@@ -1,0 +1,57 @@
+{
+  "controls" : [
+
+  ],
+  "inks" : [
+    {
+      "colour" : "indigo",
+      "hold" : "step",
+      "id" : "indigo",
+      "max" : 1,
+      "min" : 0,
+      "target" : "open"
+    }
+  ],
+  "lanes" : [
+    {
+      "grid" : "free",
+      "id" : "hats",
+      "name" : "hat",
+      "snap" : 0,
+      "swingMs" : 0
+    },
+    {
+      "grid" : "eighth",
+      "id" : "kick",
+      "name" : "kick",
+      "snap" : 1,
+      "swingMs" : 0
+    }
+  ],
+  "ops" : [
+    {
+      "action" : {
+        "stutter" : {
+          "rate" : 3
+        }
+      },
+      "id" : "r7",
+      "lane" : "hat",
+      "marks" : [
+        "m7"
+      ],
+      "says" : "roll the last beat",
+      "span" : {
+        "from" : 7,
+        "to" : 8
+      },
+      "variable" : "$roll"
+    }
+  ],
+  "panels" : [
+
+  ],
+  "slices" : [
+
+  ]
+}

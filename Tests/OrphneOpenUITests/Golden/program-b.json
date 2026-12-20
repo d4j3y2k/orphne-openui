@@ -1,0 +1,48 @@
+{
+  "controls" : [
+
+  ],
+  "inks" : [
+    {
+      "colour" : "indigo",
+      "hold" : "step",
+      "id" : "indigo",
+      "max" : 1,
+      "min" : 0.15,
+      "target" : "lpf"
+    },
+    {
+      "colour" : "cyan",
+      "hold" : "step",
+      "id" : "cyan",
+      "max" : 0.7,
+      "min" : 0,
+      "target" : "delay"
+    }
+  ],
+  "lanes" : [
+    {
+      "grid" : "free",
+      "id" : "hats",
+      "name" : "hat",
+      "snap" : 0,
+      "swingMs" : 0
+    },
+    {
+      "grid" : "eighth",
+      "id" : "kick",
+      "name" : "kick",
+      "snap" : 1,
+      "swingMs" : 0
+    }
+  ],
+  "ops" : [
+
+  ],
+  "panels" : [
+
+  ],
+  "slices" : [
+
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "controls" : [
+    {
+      "id" : "build",
+      "kind" : {
+        "fader" : {
+          "lane" : "hat",
+          "target" : "hpf"
+        }
+      },
+      "label" : "Build",
+      "span" : {
+        "from" : 6,
+        "to" : 8
+      },
+      "value" : 1,
+      "variable" : "$build"
+    }
+  ],
+  "inks" : [
+    {
+      "colour" : "indigo",
+      "hold" : "step",
+      "id" : "indigo",
+      "max" : 1,
+      "min" : 0,
+      "target" : "drive"
+    }
+  ],
+  "lanes" : [
+    {
+      "grid" : "free",
+      "id" : "hats",
+      "name" : "hat",
+      "snap" : 0,
+      "swingMs" : 0
+    },
+    {
+      "grid" : "eighth",
+      "id" : "kick",
+      "name" : "kick",
+      "snap" : 1,
+      "swingMs" : 0
+    }
+  ],
+  "ops" : [
+    {
+      "action" : {
+        "ramp" : {
+          "end" : 0.19999999999999996,
+          "start" : 1,
+          "target" : "level"
+        }
+      },
+      "id" : "r4",
+      "lane" : "kick",
+      "marks" : [
+        "m4"
+      ],
+      "says" : "duck the kick as it builds",
+      "span" : {
+        "from" : 6,
+        "to" : 8
+      }
+    },
+    {
+      "action" : {
+        "stutter" : {
+          "rate" : 4
+        }
+      },
+      "id" : "r7",
+      "lane" : "hat",
+      "marks" : [
+        "m7"
+      ],
+      "says" : "roll harder as it builds",
+      "span" : {
+        "from" : 7,
+        "to" : 8
+      }
+    }
+  ],
+  "panels" : [
+
+  ],
+  "slices" : [
+
+  ]
+}

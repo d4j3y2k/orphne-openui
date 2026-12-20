@@ -1,0 +1,40 @@
+{
+  "controls" : [
+
+  ],
+  "inks" : [
+    {
+      "colour" : "indigo",
+      "hold" : "step",
+      "id" : "indigo",
+      "max" : 1,
+      "min" : 0,
+      "target" : "open"
+    }
+  ],
+  "lanes" : [
+    {
+      "grid" : "free",
+      "id" : "hats",
+      "name" : "hat",
+      "snap" : 0,
+      "swingMs" : 0
+    },
+    {
+      "grid" : "free",
+      "id" : "kick",
+      "name" : "kick",
+      "snap" : 0,
+      "swingMs" : 0
+    }
+  ],
+  "ops" : [
+
+  ],
+  "panels" : [
+
+  ],
+  "slices" : [
+
+  ]
+}
